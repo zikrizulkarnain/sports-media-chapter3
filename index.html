@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sports and Mass Media: Chapter 3</title>
+<meta name="claude:search" content="An interactive lesson on sports and mass media. Students read short notes in simple English, play sorting, matching and ordering activities, plan campus media coverage and take a final quiz. Court-green design with progress tracking.">
+<style>
+:root{--bg:#f2f6f5;--card:#fff;--ink:#14263a;--court:#12705f;--red:#b80f2e;--line:#c5d6d2;--sun:#f4c430;--ok:#dcf3e4;--no:#fde3e3;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1a26;--card:#172738;--ink:#e8f0f2;--court:#4fc2a8;--red:#ff7a8d;--line:#31485a;--ok:#163d2e;--no:#4a2430;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1a26;--card:#172738;--ink:#e8f0f2;--court:#4fc2a8;--red:#ff7a8d;--line:#31485a;--ok:#163d2e;--no:#4a2430;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header{background:#12705f;color:#fff;border-bottom:6px solid var(--sun)}
+.wrap{max-width:720px;margin:auto;padding:16px}
+h1,h2,h3{line-height:1.2;font-family:'Trebuchet MS',system-ui,sans-serif}h1{margin:8px 0;font-size:2rem}
+progress{width:100%;height:12px;accent-color:var(--sun)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer}
+button:hover{border-color:var(--court)}button:focus-visible,textarea:focus-visible{outline:3px solid var(--sun)}
+nav button[aria-current=true]{background:var(--sun);color:#14263a;border-color:var(--sun)}
+.q{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
+.q p{margin:0 0 8px}.opts{display:flex;flex-wrap:wrap;gap:8px}
+.q .good{background:var(--ok);border-color:var(--court)}.q .bad{background:var(--no);border-color:var(--red)}
+.note{border-left:5px solid var(--court);padding-left:14px}.ex{color:var(--court);font-weight:600}
+textarea{width:100%;font:inherit;padding:8px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:8px}
+.next{margin:20px 0;background:var(--red);color:var(--bg);border-color:var(--red)}
+</style></head><body>
+<header><div class="wrap"><h1>Sports and Mass Media</h1><div>HSM3154 Chapter 3: learn, play, then test yourself</div>
+<progress id="bar" max="7" value="0" aria-label="Lesson progress"></progress><div id="pt"></div><nav id="nav"></nav></div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap" style="border-top:2px solid var(--line);font-size:.9rem">© 2026 Zikri Zulkarnain. All rights reserved. Free for students’ learning. Not to be sold, copied for profit or republished without written permission. Third-party sources remain the property of their owners.</footer>
+<script>
+const S=[
+{id:'definition',t:'3.1 Definition',h:'What is sports mass media?',
+n:[['Mass media','Channels that send messages to many people, such as TV, radio, newspapers, news sites and large online platforms.','A badminton final shown live on TV.'],['Sports mass media','Sport news, live matches, interviews and highlights made by broadcasters, journalists, clubs and creators.','A college club posts futsal highlights.'],['Communication process','A sender creates a message and uses a channel to reach an audience, who then gives feedback.','Fans comment on a match poster.']],
+order:['Sender: campus event team','Message: futsal match poster','Channel: college social page','Audience: students and fans','Feedback: shares and questions']},
+{id:'features',t:'3.2 Features',h:'What makes media special?',
+n:[['Five features','Reach (many people), speed (fast updates), format (text, photo, video, live), access (depends on device, cost and internet) and feedback (comments and shares).','A goal replay spreads in minutes.'],['Traditional and digital','Traditional media is usually scheduled. Digital media is often interactive and available any time. They can overlap.','A TV station also streams a match online.']],
+o:['Traditional','Digital'],q:[['A printed newspaper reports yesterday’s hockey result.',0,'Print is traditional media.'],['Fans vote for the best player in a live app.',1,'Apps let the audience interact.'],['A radio station broadcasts football commentary.',0,'Radio is traditional media.'],['You replay a netball goal on a video platform at midnight.',1,'This is on-demand digital media.']]},
+{id:'functions',t:'3.3 Functions',h:'What does media do for sport?',
+n:[['Inform','Gives results, schedules, rules and announcements.','Posting the venue of sports day.'],['Educate and entertain','Explains skills and safety, or gives fans enjoyment.','A warm-up video, or a highlight montage.'],['Connect and promote','Brings fans together and builds interest in events and sponsors.','A sponsor logo on a tournament poster.']],
+o:['Inform','Educate','Entertain','Connect','Promote'],q:[['A video explains the offside rule.',1,'It helps people understand.'],['A page posts the final score: 3–2.',0,'It reports a fact.'],['Fans from many countries chat about the Olympics.',3,'It creates a shared conversation.'],['A poster invites students to buy tickets.',4,'It builds interest in an event.'],['A music montage shows amazing rallies.',2,'Its main goal is enjoyment.']]},
+{id:'content',t:'3.4 Content',h:'How are sport messages created?',
+n:[['Types of content','News, live sport, features, opinions and marketing.','A story about an athlete’s journey is a feature.'],['Framing','Choosing one angle of a story.','“Great teamwork wins final” or “One mistake loses final”.'],['Fairness and ethics','Verify facts, get consent, stay balanced, give credit and correct mistakes. Describe performance, not stereotypes.','Report a female footballer’s skill, not her looks.']],
+o:['Good practice','Poor practice'],q:[['Check the spelling of players’ names before posting.',0,'Always verify.'],['Share a photo of a crying injured player without permission.',1,'Respect consent and privacy.'],['Copy a photographer’s picture and remove the name.',1,'Credit creators and respect their rights.'],['Post a clear correction after giving the wrong score.',0,'Correct mistakes openly and quickly.'],['Write about a wheelchair athlete’s speed and tactics.',0,'Focus on athletic performance.']]},
+{id:'impacts',t:'3.5 Impacts',h:'Benefits, risks and inequality',
+n:[['Benefits','Awareness, participation, money opportunities and a sense of belonging.','Watching badminton makes a child want to play.'],['Risks','False news, harassment, unequal coverage and pressure to get clicks.','A rumour says a player is injured when she is not.']],
+o:['Benefit','Risk'],q:[['A sponsor discovers a small club through its videos.',0,'Visibility brings support.'],['Users body-shame a swimmer in the comments.',1,'This is harassment.'],['Football gets all the headlines while sepak takraw gets none.',1,'This is unequal coverage.'],['Students feel proud while cheering the national team online.',0,'This builds social identity.'],['A page invents a fight between players to get clicks.',1,'This is commercial pressure and false news.']]},
+{id:'theories',t:'3.6 Theories',h:'How can media influence people?',
+n:[['Agenda-setting','Repeated coverage affects what people think is important.','Daily football headlines.'],['Framing','The angle affects how people understand an event.','Praising teamwork or blaming one player.'],['Cultivation','Long, repeated viewing may shape what people think is normal.','Seeing only elite athletes may make sport seem too hard.'],['Social learning','People may learn behaviour by watching others.','Copying a player who shakes hands after losing.'],['Uses and gratifications','People choose media to meet their needs: information, fun, identity, social life or relaxation.','Watching analysis to learn tactics.']],
+o:['Agenda-setting','Framing','Cultivation','Social learning','Uses and gratifications'],q:[['A boy copies his hero’s rude reaction to a referee.',3,'He learned by observing.'],['Aina watches a match to relax after class.',4,'She chose media for a need.'],['Weeks of headlines make students talk mostly about futsal.',0,'Attention makes a topic seem important.'],['After years of watching only professionals, Ali thinks all players must be elite.',2,'Repeated patterns shaped his view.'],['A headline calls a loss “a brave fight”.',1,'It chooses a positive angle.']]},
+{id:'quiz',t:'Final quiz',h:'Test yourself',n:[],q:[
+['Which is the best meaning of mass media?',['Channels that reach large audiences','A private chat between two friends','A sports training plan'],0],
+['In the communication process, comments from fans are…',['the sender','feedback','the channel'],1],
+['Which is a feature of digital media?',['It is never wrong','It is often interactive','It is only printed'],1],
+['Posting tomorrow’s match time mainly…',['informs','entertains','cultivates'],0],
+['Choosing one angle for a story is called…',['consent','framing','reach'],1],
+['Before posting a score, you should first…',['add a rumour','verify it','remove the credit'],1],
+['Which is a risk of sport media?',['Harassment of athletes','More people learning a sport','Fans feeling they belong'],0],
+['Who is linked to social learning theory?',['Gerbner','McCombs and Shaw','Bandura'],2]]}];
+let done={},plan={},cur='definition';
+try{const d=JSON.parse(localStorage.getItem('c3'))||{};done=d.done||{};plan=d.plan||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('c3',JSON.stringify({done,plan}))}catch(e){}};
+const $=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+const mix=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+const M=document.getElementById('main');
+function progress(){const n=S.filter(s=>done[s.id]).length;document.getElementById('bar').value=n;document.getElementById('pt').textContent=n+' of 7 activities completed';
+const nav=document.getElementById('nav');nav.textContent='';S.forEach(s=>{const b=$('button',(done[s.id]?'✓ ':'')+s.t);b.setAttribute('aria-current',s.id===cur);b.onclick=()=>go(s.id);nav.append(b)})}
+function finish(s){done[s.id]=1;save();progress()}
+function again(){const b=$('button','Play again');b.onclick=()=>go(cur);return b}
+function quiz(s){let left=s.q.length,score=0;const out=$('h3');out.setAttribute('aria-live','polite');
+mix(s.q).forEach(q=>{const fin=Array.isArray(q[1]),opts=fin?q[1]:s.o,ans=fin?q[2]:q[1];
+const box=$('div','', 'q'),row=$('div','','opts'),fb=$('p');fb.setAttribute('aria-live','polite');box.append($('p',q[0]),row);
+opts.forEach((o,i)=>{const b=$('button',o);b.onclick=()=>{[...row.children].forEach(c=>c.disabled=true);const ok=i===ans;b.className=ok?'good':'bad';row.children[ans].className='good';score+=ok;
+fb.textContent=(ok?'Correct. ':'Not quite. The answer is “'+opts[ans]+'”. ')+(fin?'':q[2]);
+if(!--left){out.textContent='You scored '+score+' out of '+s.q.length+(score===s.q.length?'. Champion!':'. Read the notes and try again.');finish(s);M.insertBefore(again(),out.nextSibling)}};row.append(b)});
+box.append(fb);M.append(box)});M.append(out)}
+function order(s){M.append($('p','Tap the steps in the correct order.'));const box=$('div','','q'),list=$('ol'),row=$('div','','opts'),fb=$('p');fb.setAttribute('aria-live','polite');let i=0;
+mix(s.order).forEach(x=>{const b=$('button',x);b.onclick=()=>{if(x===s.order[i]){i++;list.append($('li',x));b.remove();fb.textContent='Correct.';if(i===s.order.length){fb.textContent='Well done! You built the full process.';finish(s);box.append(again())}}else fb.textContent='Not yet. What happens at step '+(i+1)+'?'};row.append(b)});
+box.append(list,row,fb);M.append(box)}
+function planner(){M.append($('h2','Group task: plan your sports day coverage'),$('p','Take 5 minutes. Write what your team will post. Your answers stay on this device.'));
+[['before','Before the event (example: a checked poster with date and venue)'],['during','During the event (example: live scores and respectful photos)'],['after','After the event (example: results and stories about different athletes)']].forEach(([k,l])=>{const lab=$('label',l),t=$('textarea');t.rows=3;t.value=plan[k]||'';t.oninput=()=>{plan[k]=t.value;save()};lab.append(t);M.append(lab)});
+M.append($('p','Check your plan: Are facts verified? Did people give consent? Are different sports and athletes included?'))}
+function go(id){cur=id;const k=S.findIndex(s=>s.id===id),s=S[k];M.textContent='';M.append($('h2',s.h));
+s.n.forEach(([a,b,c])=>{const d=$('div','','note');d.append($('h3',a),$('p',b),$('p','Sport example: '+c,'ex'));M.append(d)});
+if(s.id!=='quiz')M.append($('h2','Your turn'));s.order?order(s):quiz(s);
+if(id==='theories')planner();
+if(S[k+1]){const b=$('button','Go to '+S[k+1].t,'next');b.onclick=()=>go(S[k+1].id);M.append(b)}
+else{const r=$('button','Reset all my progress','next');r.onclick=()=>{done={};plan={};save();go('definition')};M.append(r)}
+progress();history.replaceState(null,'','#'+id);scrollTo(0,0)}
+const fromHash=()=>{const h=location.hash.slice(1);go(S.some(s=>s.id===h)?h:'definition')};
+addEventListener('hashchange',fromHash);fromHash();
+</script></body></html>
